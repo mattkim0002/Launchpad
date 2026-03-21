@@ -1,0 +1,13 @@
+{
+  "name": "launchpad",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:extension": "cd extension && npm run build",
+    "dev:extension": "cd extension && npm run dev"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.2.22",
+    "typescript": "^5.6.3"
+  }
+}
